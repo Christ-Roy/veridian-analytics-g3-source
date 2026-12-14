@@ -1,0 +1,65 @@
+# GÉNÉRÉ par nomad-veridian/standards/dependabot/generer.py : ne pas éditer à la main.
+# Source : depots.tsv (arbre GitHub) + ignores.tsv (exceptions, avec raison). Fusion auto des patch et
+# mineures : .github/workflows/fusion-dependances.yml (fusion-dependabot). Majeures : une PR groupée.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /client
+    schedule: { interval: weekly, day: monday, time: "06:00", timezone: Europe/Paris }
+    open-pull-requests-limit: 5
+    groups:
+      securite:
+        applies-to: security-updates
+        patterns: ['*']
+        update-types: [minor, patch]
+      mineures-et-correctifs:
+        update-types: [minor, patch]
+      majeures:
+        update-types: [major]
+  - package-ecosystem: npm
+    directory: /docs
+    schedule: { interval: weekly, day: monday, time: "06:00", timezone: Europe/Paris }
+    open-pull-requests-limit: 5
+    groups:
+      securite:
+        applies-to: security-updates
+        patterns: ['*']
+        update-types: [minor, patch]
+      mineures-et-correctifs:
+        update-types: [minor, patch]
+      majeures:
+        update-types: [major]
+  - package-ecosystem: npm
+    directory: /server
+    schedule: { interval: weekly, day: monday, time: "06:00", timezone: Europe/Paris }
+    open-pull-requests-limit: 5
+    groups:
+      securite:
+        applies-to: security-updates
+        patterns: ['*']
+        update-types: [minor, patch]
+      mineures-et-correctifs:
+        update-types: [minor, patch]
+      majeures:
+        update-types: [major]
+  - package-ecosystem: npm
+    directory: /shared
+    schedule: { interval: weekly, day: monday, time: "06:00", timezone: Europe/Paris }
+    open-pull-requests-limit: 5
+    groups:
+      securite:
+        applies-to: security-updates
+        patterns: ['*']
+        update-types: [minor, patch]
+      mineures-et-correctifs:
+        update-types: [minor, patch]
+      majeures:
+        update-types: [major]
+  - package-ecosystem: docker
+    directories: [/client, /server]
+    schedule: { interval: weekly, day: monday, time: "06:00", timezone: Europe/Paris }
+    groups:
+      images:
+        update-types: [minor, patch]
+      images-majeures:
+        update-types: [major]
