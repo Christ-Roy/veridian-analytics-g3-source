@@ -5,7 +5,7 @@ version: 2
 updates:
   - package-ecosystem: npm
     directory: /client
-    schedule: { interval: weekly, day: monday, time: "06:00", timezone: Europe/Paris }
+    schedule: { interval: weekly, day: monday, time: "04:42", timezone: Europe/Paris }
     open-pull-requests-limit: 5
     groups:
       securite:
@@ -18,7 +18,7 @@ updates:
         update-types: [major]
   - package-ecosystem: npm
     directory: /docs
-    schedule: { interval: weekly, day: monday, time: "06:00", timezone: Europe/Paris }
+    schedule: { interval: weekly, day: monday, time: "04:42", timezone: Europe/Paris }
     open-pull-requests-limit: 5
     groups:
       securite:
@@ -31,7 +31,7 @@ updates:
         update-types: [major]
   - package-ecosystem: npm
     directory: /server
-    schedule: { interval: weekly, day: monday, time: "06:00", timezone: Europe/Paris }
+    schedule: { interval: weekly, day: monday, time: "04:42", timezone: Europe/Paris }
     open-pull-requests-limit: 5
     groups:
       securite:
@@ -44,7 +44,7 @@ updates:
         update-types: [major]
   - package-ecosystem: npm
     directory: /shared
-    schedule: { interval: weekly, day: monday, time: "06:00", timezone: Europe/Paris }
+    schedule: { interval: weekly, day: monday, time: "04:42", timezone: Europe/Paris }
     open-pull-requests-limit: 5
     groups:
       securite:
@@ -57,7 +57,7 @@ updates:
         update-types: [major]
   - package-ecosystem: docker
     directories: [/client, /server]
-    schedule: { interval: weekly, day: monday, time: "06:00", timezone: Europe/Paris }
+    schedule: { interval: weekly, day: monday, time: "04:42", timezone: Europe/Paris }
     groups:
       images:
         update-types: [minor, patch]
