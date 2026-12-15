@@ -6,7 +6,7 @@
 # modification de package.json ne peut atteindre, parce qu'elles ne sont pas
 # dans les dependances du projet. Elles se corrigent par la base, ou en
 # retirant npm de l'image finale -- ici on fait les deux.
-FROM node:24-alpine AS builder
+FROM node:26-alpine AS builder
 
 WORKDIR /app
 
@@ -49,7 +49,7 @@ RUN rm -rf node_modules/@rybbit/shared \
  && cp -r /app/shared/package.json /app/shared/dist node_modules/@rybbit/shared/
 
 # Runtime image
-FROM node:24-alpine
+FROM node:26-alpine
 
 WORKDIR /app
 
