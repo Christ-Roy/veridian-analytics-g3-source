@@ -16,6 +16,11 @@ updates:
         update-types: [minor, patch]
       majeures:
         update-types: [major]
+    cooldown:
+      default-days: 7
+      semver-major-days: 14
+      semver-minor-days: 7
+      semver-patch-days: 3
   - package-ecosystem: npm
     directory: /docs
     schedule: { interval: weekly, day: monday, time: "04:42", timezone: Europe/Paris }
@@ -29,6 +34,11 @@ updates:
         update-types: [minor, patch]
       majeures:
         update-types: [major]
+    cooldown:
+      default-days: 7
+      semver-major-days: 14
+      semver-minor-days: 7
+      semver-patch-days: 3
   - package-ecosystem: npm
     directory: /server
     schedule: { interval: weekly, day: monday, time: "04:42", timezone: Europe/Paris }
@@ -42,6 +52,11 @@ updates:
         update-types: [minor, patch]
       majeures:
         update-types: [major]
+    cooldown:
+      default-days: 7
+      semver-major-days: 14
+      semver-minor-days: 7
+      semver-patch-days: 3
   - package-ecosystem: npm
     directory: /shared
     schedule: { interval: weekly, day: monday, time: "04:42", timezone: Europe/Paris }
@@ -55,6 +70,11 @@ updates:
         update-types: [minor, patch]
       majeures:
         update-types: [major]
+    cooldown:
+      default-days: 7
+      semver-major-days: 14
+      semver-minor-days: 7
+      semver-patch-days: 3
   - package-ecosystem: docker
     directories: [/client, /server]
     schedule: { interval: weekly, day: monday, time: "04:42", timezone: Europe/Paris }
@@ -63,3 +83,5 @@ updates:
         update-types: [minor, patch]
       images-majeures:
         update-types: [major]
+    cooldown:
+      default-days: 7
